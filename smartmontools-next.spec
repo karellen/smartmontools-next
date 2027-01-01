@@ -7,7 +7,7 @@
 
 Summary:	Tools for monitoring SMART capable hard disks
 Name:		%{packagename}-next
-Version:	8.1.0
+Version:	8.1.1
 Release:	1
 Epoch:		1
 License:	GPL-2.0-or-later
@@ -195,6 +195,9 @@ fi
 %ghost %verify(not md5 size mode mtime) %{_sharedstatedir}/selinux/%{selinuxtype}/active/modules/200/%{modulename}
 
 %changelog
+* Fri Jan 01 2027 Karellen Supervisor <supervisor@karellen.co> 8.1.1-1
+- Update 2027-01-01T12:07:27Z (supervisor@karellen.co)
+
 * Thu Dec 31 2026 Karellen Supervisor <supervisor@karellen.co> 8.1.0-1
 - Update 2026-12-31T12:07:22Z (supervisor@karellen.co)
 
